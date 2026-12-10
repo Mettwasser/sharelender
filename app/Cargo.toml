@@ -4,3 +4,22 @@ version = "0.1.0"
 edition = "2024"
 
 [dependencies]
+gpui-kit = "0.13.0"
+spacetimedb-sdk = "2.17.0"
+tracing = "0.1.44"
+auth = { path = "./auth" }
+futures = "0.3.34"
+
+
+[profile.dev]
+opt-level = 0
+debug = 1
+incremental = true
+codegen-units = 256
+
+[profile.dev.package."*"]
+debug = false
+opt-level = 2
+
+[workspace]
+members = ["auth"]

@@ -1,0 +1,13 @@
+[package]
+name = "auth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1"
+async-compat = "0.2"
+openidconnect = "4"
+open = "5"
+serde = { version = "1", features = ["derive"] }
+tokio = { version = "1", features = ["net", "io-util", "time"] }
+url = "2"
