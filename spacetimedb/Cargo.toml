@@ -1,0 +1,11 @@
+[package]
+name = "spacetimedb"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+spacetimedb = "2.17.0"
+
+[dev-dependencies]
+spacetimedb = { version = "2.12.0", features = ["test-utils"] }
+icu_calendar = ">=2.1, <2.2"
